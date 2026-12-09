@@ -11,9 +11,8 @@ def publish_library():
  snapshot=json.loads((BASE/'data/library.json').read_text())
  # Keep editorial provenance in the repository, outside the public payload.
  snapshot={k:v for k,v in snapshot.items() if k in ['roots','verses','attribution']}
- for root in snapshot['roots']:
-  for key in ['summary','requirement','sourceHash','firstAdded']:
-   root.pop(key,None)
+ public_fields={'id','letters','title','subtitle','forms','sections','references','order'}
+ snapshot['roots']=[{k:v for k,v in root.items() if k in public_fields} for root in snapshot['roots']]
  (OUT/'assets/data.json').write_text(json.dumps(snapshot,ensure_ascii=False))
 if '--refresh-import' not in sys.argv:
  publish_library()

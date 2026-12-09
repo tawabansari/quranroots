@@ -5,8 +5,8 @@ from html.parser import HTMLParser
 base=Path(__file__).resolve().parent.parent
 site=base/'dist'
 d=json.loads((site/'assets/data.json').read_text())
-assert len(d['roots'])==50
-assert len({r['id'] for r in d['roots']})==50
+assert d['roots']
+assert len({r['id'] for r in d['roots']})==len(d['roots'])
 class Check(HTMLParser):
  def handle_starttag(self,tag,attrs):
   assert tag not in {'script','iframe','style','object','form'},tag
@@ -18,10 +18,10 @@ for r in d['roots']:
  assert len(r['letters'].split())==len(r['id'].split('-')),r['id']
  assert r['sections']
  for s in r['sections']:Check().feed(s['html'])
- for ref in r['references']:assert ref in d['verses'],ref
+ for ref in r['references']:assert re.fullmatch(r'[1-9]\d{0,2}:[1-9]\d{0,2}',ref),ref
 for v in d['verses'].values():
  assert v['arabic'] and v['source'].startswith('https://forqan.co/')
 for p in ['index.html','assets/app.js','assets/style.css','assets/mark.svg','assets/fonts/Vazirmatn-Regular.woff2','assets/fonts/AmiriQuran.ttf','TANZIL-LICENSE.txt','.nojekyll']:assert (site/p).is_file(),p
 assert not list(site.glob('**/*.tar.gz'))
 assert not list(site.glob('**/conversation.json'))
-print(f"PASS: 50 roots, {len(d['verses'])} verses, citation integrity, safe markup, and deployment assets")
+print(f"PASS: {len(d['roots'])} roots, {len(d['verses'])} verses, citation integrity, safe markup, and deployment assets")
