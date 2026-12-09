@@ -14,3 +14,12 @@
 .approach-content{min-width:0}.approach-content section{scroll-margin-top:28px;margin-bottom:38px;padding-bottom:30px;border-bottom:1px solid var(--line)}.approach-content h2{font-size:25px;line-height:1.7;margin-bottom:18px}.approach-content p{font-size:17px;line-height:2.1;margin:14px 0}.reading-sources{margin-top:20px;font-size:14px}.reading-sources summary{cursor:pointer}.reading-sources li{margin:9px 0;overflow-wrap:anywhere}.approach-closing{padding:24px;border-inline-start:3px solid var(--gold);background:var(--soft);font-weight:700}.study-language{font-size:14px;color:var(--muted);margin-bottom:24px}
 @media(max-width:950px){.hero h1{font-size:42px}.approach-layout{grid-template-columns:190px minmax(0,1fr);gap:30px}}
 @media(max-width:650px){.hero h1{font-size:37px}.approach-layout{display:block;margin-top:30px}.approach-toc{position:static;max-height:none;overflow:visible;border:1px solid var(--line);border-radius:6px;padding:18px;margin-bottom:32px}.approach-page h1{font-size:32px}.approach-content h2{font-size:23px}.approach-content p{font-size:16px}}
+
+/* Full Quran witnesses and local scholarly citations in approved studies. */
+.study-content .quran-verse{background:var(--soft);border-inline-start:3px solid var(--gold);margin:28px 0;padding:22px 26px}
+.study-content .quran-verse p[lang="ar"]{font-family:Amiri,serif;font-size:29px;line-height:2.3;text-align:right;direction:rtl;margin:0 0 14px}
+.study-content .quran-verse .verse-reference{font-size:14px;line-height:1.8;margin:0;color:var(--muted)}
+.study-content span[lang="ar"]{font-family:Amiri,serif;font-size:1.15em}
+.study-content [id]{scroll-margin-top:28px}
+.reference-grid .reference-missing{border:1px solid var(--line);padding:18px;border-radius:6px;text-align:start}
+@media(max-width:650px){.study-content .quran-verse{padding:16px}.study-content .quran-verse p[lang="ar"]{font-size:25px}}
