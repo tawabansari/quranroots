@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#15483f">
+  <title>قرآن کریم | ریشه‌های قرآن</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" as="font" href="fonts/AmiriQuran.ttf" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="reader.css">
+  <script>if ("scrollRestoration" in history) history.scrollRestoration = "manual";</script>
+  <script>const volumes = Object.create(null);</script>
+  <script defer src="directory.js"></script>
+  <script defer src="reader.js"></script>
+</head>
+<body>
+  <a href="#content" class="skip">رفتن به متن</a>
+  <header class="top">
+    <div class="frame">
+      <a href="../" class="brand" title="بازگشت به کتابخانه"><img alt="" src="mark.svg" width="41" height="41">ریشه‌های قرآن</a>
+      <nav aria-label="بخش‌های سایت">
+        <a href="#read" id="read-link">قرآن کریم</a>
+        <a href="#roots" id="roots-link">پژوهش ریشه‌ها</a>
+        <a href="#saved" id="saved-link">نشان‌ها</a>
+      </nav>
+      <button data-action="search" class="search-trigger"><span data-icon="search"></span><span>جستجو</span></button>
+    </div>
+  </header>
+  <main class="frame" id="content" tabindex="-1">
+    <p class="notice">در حال باز کردن قرآن…</p>
+    <noscript>برای خواندن قرآن، اجرای برنامه‌های مرورگر را فعال کنید.</noscript>
+  </main>
+  <footer class="frame">
+    <div>© ۲۰۲۶ ریشه‌های قرآن</div>
+    <div>متن مصحف مدینه، روایت حفص از عاصم · <a href="https://qurancomplex.gov.sa/fonts/hafs" target="_blank" rel="noopener">مجمع ملک فهد</a></div>
+    <a href="rights.html" target="_blank" rel="noopener">ماخذها و حقوق نشر</a>
+  </footer>
+  <dialog id="picker" aria-labelledby="picker-title">
+    <div class="row"><h2 id="picker-title"></h2><button class="icon" data-action="close" aria-label="بستن"><span data-icon="close"></span></button></div>
+    <input id="find" type="search" autocomplete="off" aria-label="جستجو">
+    <div id="choices"></div>
+  </dialog>
+</body>
+</html>

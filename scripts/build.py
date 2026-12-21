@@ -16,6 +16,8 @@ def publish_library():
  (OUT/'assets/data.json').write_text(json.dumps(snapshot,ensure_ascii=False))
 if '--refresh-import' not in sys.argv:
  publish_library()
+ from reader import build_reader
+ build_reader(OUT)
  (OUT/'.nojekyll').touch()
  print('Built static site from versioned library snapshot.')
  sys.exit(0)

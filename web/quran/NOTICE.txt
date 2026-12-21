@@ -1,0 +1,123 @@
+# قرآن کریم | مصحف مدینه، روایت حفص از عاصم | ویرایش دیجیتال ۱
+# ۱۱۴ سوره، ۶۲۳۶ آیه و ۱۱۲ بسم الله آغازین بی‌شماره
+# ماخذ متن عربی و رسم عثمانی، سند مصحف مدینه از مجمع ملک فهد برای چاپ قرآن کریم، بسته قلم نسخه ۳
+# https://qurancomplex.gov.sa/fonts/hafs
+# تدوین، مقابله و آماده‌سازی دیجیتال، پروژه ریشه‌های قرآن
+# © ۲۰۲۶ پروژه ریشه‌های قرآن | QuranRoots.org
+# حقوق نشر تدوین دیجیتال، طراحی و یادداشت‌های اختصاصی این نسخه برای پروژه ریشه‌های قرآن محفوظ است.
+# این اعلام حقوق به کار اختصاصی پروژه محدود است. حقوق مجمع و دیگر صاحبان آثار محفوظ است.
+# در تهیه نسخه‌های مجاز، متن آیات، رسم، اعراب، علایم وقف و شماره آیات را عینا حفظ کنید.
+# نام پروژه، نشانی زیر، ماخذ متن و این یادداشت را در نسخه‌های مجاز به طور کامل درج کنید.
+# شرایط استفاده از متن مصحف و قلم‌ها تابع حقوق صاحبان آنها است.
+# https://quranroots.org/
+
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Quranic Arabic Corpus (morphology, version 0.4)
+#  Copyright (C) 2011 Kais Dukes
+#  License: GNU General Public License
+#
+#  The Quranic Arabic Corpus includes syntactic and morphological
+#  annotation of the Quran, and builds on the verified Arabic text
+#  distributed by the Tanzil project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies
+#    of this file, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This annotation can be used in any website or application,
+#    provided its source (the Quranic Arabic Corpus) is clearly
+#    indicated, and a link is made to http://corpus.quran.com to enable
+#    users to keep track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies
+#    of the text, and shall be reproduced appropriately in all works
+#    derived from or containing substantial portion of this file.
+#
+#  Please check updates at: http://corpus.quran.com/download
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Uthmani, version 1.0.2)
+#  Copyright (C) 2008-2009 Tanzil.info
+#  License: Creative Commons BY-ND 3.0 Unported
+#
+#  This copy of quran text is carefully produced, highly
+#  verified and continuously monitored by a group of specialists
+#  at Tanzil project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This quran text can be used in any website or application,
+#    provided its source (Tanzil.info) is clearly indicated, and
+#    a link is made to http://tanzil.info to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies
+#    of the text, and shall be reproduced appropriately in all files
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.info/updates/
+#
+#====================================================================
+
+
+
+پیکره صرفی قرآن، پرونده دوم همان پروژه
+https://github.com/kaisdukes/quranic-corpus-api/blob/17a9062416eccc332111ef3e84f74072d709e187/src/main/resources/data/morphology.txt
+
+© ۲۰۲۶ پروژه ریشه‌های قرآن
+https://quranroots.org/
+حقوق تدوین شناسنامه‌ها، برنامه، مقابله و یادداشت‌های اختصاصی برای پروژه ریشه‌های قرآن محفوظ است. حقوق منابع به صاحبان آنها تعلق دارد.
+
+فرقان، منبع مقابله و ماخذ پژوهش‌های پیشین
+https://forqan.co/
+
+منبع جدول روابط نحوی، پیکره عربی قرآن، قیس دوکس و همکاران
+https://corpus.quran.com/
+https://github.com/kaisdukes/quranic-corpus-api/blob/17a9062416eccc332111ef3e84f74072d709e187/src/main/resources/data/syntax.txt
+© ۲۰۲۶ پروژه ریشه‌های قرآن. حقوق پژوهش و تدوین اختصاصی پروژه محفوظ است.
+
+
+نام سوره‌ها و شمار آیات، فراداده نسخه ۱ تنزیل
+https://tanzil.net/docs/quran_metadata
+
+Arabic source: Tanzil Quran Text, Uthmani Minimal 1.1. https://tanzil.net/
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Uthmani Minimal, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================
+
+
+Forqan — https://forqan.co; preserved source research, not editorially verified by this import.
