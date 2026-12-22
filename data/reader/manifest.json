@@ -25,7 +25,7 @@
     "a-kh-r": "471b8cec33071597f48ae0754a968496a11d9ab141296cba862fce4ac1b776e0",
     "a-kh-w": "41f30fe8d62697302ae20cc2b43cb9bb9496e373277365191b38b83459c71a8b",
     "a-l-f": "7603f15578220f83efc14db63948ad23485374a09454dfcd0a5fed4d29d224a2",
-    "a-l-h": "f37f1c5e2089628994de13397b1411f0498488c493f2f74c7ac24e995053a1da",
+    "a-l-h": "accf3004c8e6de05f15e58af08cf999bc0367bcd1b84f6b089182969ba2abc67",
     "a-l-k": "f68cec0a07a272dcc274747abadc2b84ec84b051f0cd16ef9134d4f5304cb2ea",
     "a-l-l": "ae5424381d033c8f5532033cc697157ee9a58017e2e95c1895ec10bbf3a04ab5",
     "a-l-m": "3d203364c357fd69d3c96fa8857ab3fa8ef836e0993f9199ba50f4b6c572349f",
@@ -336,7 +336,7 @@
     "legacy_verses": 651,
     "multiple_positions": 1607,
     "occurrences": 14149,
-    "quotes": 6339,
+    "quotes": 6342,
     "references": 14803,
     "studies": 330,
     "word_targets": 10532,
@@ -344,13 +344,13 @@
   },
   "directory": "349ebaf95244ecd14726c62d1ac82e8c5fd1783aa596c8759753d9b802585619",
   "packs": {
-    "chapters-001-004.json.xz": "59bde2237c2004aac51b7d4b65b6db3ba0b32a0d2c685d33053ee109187bfc0f",
-    "chapters-005-009.json.xz": "7bd296057db75e621ceec64f4ef88b943a2aaf4652b10f86d2648953917ec770",
-    "chapters-010-017.json.xz": "3745222b68b0547c52774670f8100b01ca600401409494c79fae5deb03a0e5ea",
-    "chapters-018-026.json.xz": "4e070aa14a400d656d0962fb62b8c993243d4d186909d3978e04e8c3ae927266",
-    "chapters-027-039.json.xz": "da888c54e91be1772b3940ae08751b2006eaa6f1c3c7e09a07ab8b3b79589e2a",
-    "chapters-040-059.json.xz": "c03bdc2db54a919b4c60f8424a24d64fab7e1a4e7f3e776f1606dcedc36ca127",
-    "chapters-060-114.json.xz": "90c69ac16d2d6929f4c893abda1767f556cd388aedfd10d3695290c97bb889d1",
-    "studies.json.xz": "7e2f0b2369cac1eb04b85318f524b5b066aeeac9689987b29391855b9b50a266"
+    "chapters-001-004.json.xz": "46d5f1a5ed4319439893258a90766e233dd7de311bbf9a76424bdbe28d852ec5",
+    "chapters-005-009.json.xz": "acdd15534be68315c3b5c2130d77e2b9597ca9ec5e48166c955918b6fc63a96b",
+    "chapters-010-017.json.xz": "4d8daaaed548575c1adb0d3b343c6a952b4e3c8affd30ab1dcff1b6d6b9033b2",
+    "chapters-018-026.json.xz": "0d9a1ee7c237074a932bc724f516e32f7ae27b1627565c37c9e30ed0d34cbb95",
+    "chapters-027-039.json.xz": "da42f7883e037b3ba00c90a5d2fbd670e7ee006241dab9d0f1890b8ac59125ca",
+    "chapters-040-059.json.xz": "a1c37d833cf49a27c9e204af013254667c515fa3c5aa82674a3497c9be1a1ebc",
+    "chapters-060-114.json.xz": "57fb42354a1c0fd2612db108dc05dc29dc6a78f0d22bdaa39503ad47d06b59d0",
+    "studies.json.xz": "af78ccf85368fb526a48a75db7ceca23a287fbf7a91c3de8986faaed7f219e7d"
   }
 }
