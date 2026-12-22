@@ -25,7 +25,7 @@
     "a-kh-r": "471b8cec33071597f48ae0754a968496a11d9ab141296cba862fce4ac1b776e0",
     "a-kh-w": "41f30fe8d62697302ae20cc2b43cb9bb9496e373277365191b38b83459c71a8b",
     "a-l-f": "7603f15578220f83efc14db63948ad23485374a09454dfcd0a5fed4d29d224a2",
-    "a-l-h": "accf3004c8e6de05f15e58af08cf999bc0367bcd1b84f6b089182969ba2abc67",
+    "a-l-h": "64cb2c85500f6eed05ea54793c7e5410a9425012948ad12b644e2d379bbd6962",
     "a-l-k": "f68cec0a07a272dcc274747abadc2b84ec84b051f0cd16ef9134d4f5304cb2ea",
     "a-l-l": "ae5424381d033c8f5532033cc697157ee9a58017e2e95c1895ec10bbf3a04ab5",
     "a-l-m": "3d203364c357fd69d3c96fa8857ab3fa8ef836e0993f9199ba50f4b6c572349f",
@@ -332,12 +332,12 @@
     "th-y-b": "6aef1456582457fac4a923ccd96bb3a053035f17d7cfb5d9360fc92536f3da60"
   },
   "counts": {
-    "context": 2664,
+    "context": 2665,
     "legacy_verses": 651,
     "multiple_positions": 1607,
     "occurrences": 14149,
-    "quotes": 6342,
-    "references": 14803,
+    "quotes": 6343,
+    "references": 14804,
     "studies": 330,
     "word_targets": 10532,
     "words": 77880
@@ -351,6 +351,6 @@
     "chapters-027-039.json.xz": "da42f7883e037b3ba00c90a5d2fbd670e7ee006241dab9d0f1890b8ac59125ca",
     "chapters-040-059.json.xz": "a1c37d833cf49a27c9e204af013254667c515fa3c5aa82674a3497c9be1a1ebc",
     "chapters-060-114.json.xz": "57fb42354a1c0fd2612db108dc05dc29dc6a78f0d22bdaa39503ad47d06b59d0",
-    "studies.json.xz": "af78ccf85368fb526a48a75db7ceca23a287fbf7a91c3de8986faaed7f219e7d"
+    "studies.json.xz": "02ba1e3017c8cde2fd2916656c4f6f16621392012c52ff42281bc86b788c91da"
   }
 }
