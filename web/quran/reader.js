@@ -173,7 +173,11 @@ function lexicalContent(study, entry) {
     if (entry.senses.length) return senses(study,entry.senses);
     if (entry.excerpt) {
         const {text, work, url} = entry.excerpt;
-        return `<p>${escapeHtml(text)}</p><small>بخش لغوی شرح · <a target="_blank" rel="noopener noreferrer" href="${escapeHtml(url)}">${escapeHtml(work)}</a></small>`;
+        const note = entry.explanation;
+        const explanation = note && studies[note.article]
+            ? `<p>${escapeHtml(note.text)}</p><a class="back" href="#article/${note.article}/${note.anchor}">اسم مقام و الهیات تنزیهی ${icon("arrow")}</a>`
+            : "";
+        return `${explanation}<p>${escapeHtml(text)}</p><small>بخش لغوی شرح · <a target="_blank" rel="noopener noreferrer" href="${escapeHtml(url)}">${escapeHtml(work)}</a></small>`;
     }
     if (entry.singular) {
         const singular = study.entries[entry.singular];
@@ -204,7 +208,11 @@ function alternatives(part, entry) {
         const root = b.heading ? " · " + arabic([...b.heading].join(" ")) : "";
         const definitions = b.kind === "alternative_derivative_ids" && b.base !== part.base ? senses(study,candidate.senses) : "";
         const link = `<a class="back" href="#study/${b.study}/${b.base}">پژوهش ${arabic(study.letters)} ${icon("arrow")}</a>`;
-        return `<section><h4>${label}</h4>${arabic(b.expression || candidate.lemma)}${root}${definitions}${sources(study,b.sources)}${link}</section>`;
+        const other = volumes.directory.relatedStudies?.[b.root];
+        const related = other && other.entry === b.base && studies[other.study]
+            ? `<a class="back" href="#study/${other.study}/${other.entry}">پژوهش ${arabic(studies[other.study].letters)} ${icon("arrow")}</a>`
+            : "";
+        return `<section><h4>${label}</h4>${arabic(b.expression || candidate.lemma)}${root}${definitions}${sources(study,b.sources)}${link}${related}</section>`;
     }).join("")}</div>`;
 }
 function articleLink(study, slug, ref) {
@@ -243,6 +251,10 @@ function describe(part, ref) {
         html += lexicalContent(study,entry);
         if (!entry.senses.length && !entry.excerpt) html += articleLink(study, part.study, ref);
         html += alternatives(part,entry);
+        const reading = part.readingReference;
+        if (reading && studies[reading.study]) {
+            html += `<a class="back" href="#study/${reading.study}/${reading.entry}">مدخل «${arabic("حَامِيَة")}» در خوانش دیگر ${icon("arrow")}</a>`;
+        }
         if (part.scope === "direct" && study.senses.length) {
             html += `<details class="related"><summary>معانی ریشه ${arabic(study.letters)}</summary>${senses(study,study.senses)}</details>`;
         }
