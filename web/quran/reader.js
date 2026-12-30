@@ -255,6 +255,10 @@ function describe(part, ref) {
         if (reading && studies[reading.study]) {
             html += `<a class="back" href="#study/${reading.study}/${reading.entry}">مدخل «${arabic("حَامِيَة")}» در خوانش دیگر ${icon("arrow")}</a>`;
         }
+        for (const ref of part.readingReferences || []) {
+            if (!studies[ref.study]) continue;
+            html += `<a class="back" href="#study/${ref.study}/${ref.entry}">مدخل «${arabic(ref.lemma)}» در خوانش دیگر ${icon("arrow")}</a>`;
+        }
         if (part.scope === "direct" && study.senses.length) {
             html += `<details class="related"><summary>معانی ریشه ${arabic(study.letters)}</summary>${senses(study,study.senses)}</details>`;
         }
